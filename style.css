@@ -1,0 +1,67 @@
+
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 45px;
+    height: 20vh;
+    border: solid 2px blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#pai1{
+    width: 100%;
+    height: 80vh;
+    border: solid 2px black;
+    display: flex;
+    /* Organizar eixo horizontal (x) */
+    justify-content: space-evenly;
+    /* Eixo vertical (y) */
+    align-items: center;
+}
+.filho1{
+    border: solid 2px red;
+    width: 20%;
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* Espaço entre itens (todo que esta dentro do display flex vira itens) */
+    gap: 5px;
+}
+.filho1 img{
+    width: 50%;
+}
+
+
+h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    height: 20vh;
+    border: solid 2px blue;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+#pai2{
+    width: 100%;
+    height: 80vh;
+    border: solid 2px purple;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.filho2{
+    border: solid 2px red;
+    width: 20%;
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.filho2 img{
+    width: 75%;
+}
